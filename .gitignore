@@ -1,0 +1,18 @@
+# Seguridad y secretos (nunca subir)
+.ssh/
+.gnupg/
+*.pem
+*.key
+*.env
+*secret*
+*token*
+
+# Archivos dinámicos de Zsh
+*history*
+*zcompdump*
+*.zwc
+
+# Basura del sistema
+*.bak
+*.swp
+.DS_Store
