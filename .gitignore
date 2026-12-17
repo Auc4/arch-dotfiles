@@ -16,3 +16,6 @@
 *.bak
 *.swp
 .DS_Store
+
+# Autocompletados
+.vscode/

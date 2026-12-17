@@ -1,9 +1,4 @@
-# =====================================================================
-# ~/.config/zsh/.zshrc — Configuración interactiva
-# (XDG, ZDOTDIR, EDITOR y PATH se definen en ~/.zshenv)
-# =====================================================================
-
-# --- Historial ---
+# --- History ---
 export HISTFILE="$XDG_STATE_HOME/zsh/history"
 export HISTSIZE=10000
 export SAVEHIST=10000
@@ -17,12 +12,12 @@ setopt HIST_EXPIRE_DUPS_FIRST
 setopt HIST_IGNORE_ALL_DUPS
 setopt HIST_REDUCE_BLANKS
 
-# --- Autocompletado ---
+# --- AutoComplete ---
 autoload -Uz compinit
 mkdir -p "$XDG_CACHE_HOME/zsh"
 compinit -d "$XDG_CACHE_HOME/zsh/zcompdump"
 
-# --- Plugins (instalados con pacman) ---
+# --- Plugins ---
 if [ -f "/usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh" ]; then
   source "/usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh"
 fi
@@ -37,7 +32,7 @@ alias v='nvim'
 # --- Prompt ---
 eval "$(starship init zsh)"
 
-# --- Resaltado de sintaxis (debe ir al final) ---
+# --- Syntaxis Result ---
 if [ -f "/usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh" ]; then
   source "/usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
 fi
