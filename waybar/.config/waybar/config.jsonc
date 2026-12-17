@@ -1,0 +1,87 @@
+{
+	"layer": "top",
+	"position": "top",
+	"height": 36,          
+	"spacing": 4,
+
+	"modules-left": [
+		"cpu",
+		"memory",
+		"pulseaudio"
+	],
+	"modules-center": [
+		"clock",
+		"hyprland/workspaces",
+		"clock#center"
+	],
+	"modules-right": [
+		"tray",
+		"clock#date",
+		"custom/wlogout"
+	],
+	"hyprland/workspaces": {
+		"format": "{id}",
+		"on-click": "activate",
+		"format-icons": {
+			"active": "",
+			"default": "",
+			"urgent": ""
+		},
+		"sort-by-number": true,
+		"persistent-workspaces": {
+			"*": 3,
+			"HDMI-A-1": 3
+		}
+	},
+	"clock": {
+		"timezone": "America/Guayaquil",
+		"format": "{:%H}",
+		"tooltip": false
+	},
+	"clock#center": {
+		"timezone": "America/Guayaquil",
+		"format": "{:%M}",
+		"tooltip": false
+	},
+	"clock#date": {
+		"format": " {:%d/%m/%Y}",
+		"timezone": "America/Guayaquil",
+		"on-click": "brave --new-window https://calendar.google.com"
+	},
+	"tray": {
+		"icon-size": 18,   
+		"spacing": 16
+	},
+	"cpu": {
+		"interval": 30,
+		"format": " {icon}  {usage}%",
+		"format-icons" : "",
+		"max-length": 10
+	},
+	"memory": {
+		"interval": 30,
+		"format": "{icon}  {used:0.2f}GB",
+		"format-icons": "",
+		"tooltip": false,
+		"max-length": 10
+	},
+	"pulseaudio": {
+		"format": "{icon} {volume}%",
+		"format-muted": "{icon} Muted",
+		"format-icons": {
+			"default": "",
+			"muted": ""
+		},
+		"max-volume": 100,
+		"scroll-step": 5.0,
+		"on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
+		"on-click-right": "pavucontrol"
+	},
+	"custom/wlogout": {
+	"on-click": "wlogout",
+	"format": "{icon}",
+	"format-icons": {
+		"default": "\uf303"
+	}
+}
+}
