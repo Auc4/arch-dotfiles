@@ -1,0 +1,17 @@
+apple_cursor
+brave-bin
+catppuccin-gtk-theme-git
+epson-inkjet-printer-escpr
+lib32-nvidia-580xx-utils
+lunar-client
+minecraft-launcher
+numix-circle-icon-theme-git
+nvidia-580xx-dkms
+nvidia-580xx-utils
+onlyoffice-bin
+papirus-folders
+protonup-qt
+ttf-rubik-vf
+visual-studio-code-bin
+wlogout
+yay
