@@ -1,0 +1,21 @@
+/* Paleta extraída de la escena: callejón urbano al atardecer */
+
+/* Base — tomado del cielo oscuro y las sombras del callejón */
+@define-color base       #1a1a24;
+@define-color base_alt   #232330;
+@define-color crust      #131318;
+
+/* Texto — gris azulado suave, como el cielo detrás de los edificios */
+@define-color text       #c7c6d9;
+@define-color subtext    #8a89a0;
+
+/* Acento único — el naranja cálido de los letreros y farolillos */
+@define-color accent     #e08a5c;
+@define-color accent_dim #b8703f;
+
+/* Segundo acento, discreto — rosado del cielo/letrero de neón */
+@define-color accent2    #e37b8f;
+
+/* Separadores */
+@define-color sep        rgba(199, 198, 217, 0.12);
+@define-color bar_bg     rgba(19, 19, 24, 0.82);

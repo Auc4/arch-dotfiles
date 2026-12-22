@@ -1,0 +1,14 @@
+width=1000
+height=500
+
+location=center
+show=drun
+prompt=
+allow_images=true
+image_size=48
+columns=2
+hide_scroll=true
+insensitive=true
+lines=5
+haling=center
+term=kitty

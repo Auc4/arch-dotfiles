@@ -1,0 +1,531 @@
+@import "colors/colors.css";
+
+/* =========================================================
+ * GLOBAL
+ * ========================================================= */
+
+* {
+    font-family: "CaskaydiaCove Nerd Font Propo";
+    font-weight: 700;
+
+    --border-radius: 16px;
+    --border-radius-s: 8px;
+    --border-radius-xl: 18px;
+
+    --shadow: 2px 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================================================
+ * NOTIFICATIONS
+ * ========================================================= */
+
+.notification {
+    padding: 5px;
+}
+
+.notification-background {
+    background: @base_alt;
+
+    border-radius: var(--border-radius);
+
+    margin: 8px;
+    padding: 0;
+
+    border: 1px solid @sep;
+}
+
+.notification-background .close-button {
+    margin: 6px;
+    padding: 2px;
+
+    border-radius: 6px;
+
+    background: transparent;
+    color: @subtext;
+}
+
+.notification-background .close-button:hover {
+    background: @base;
+    color: @text;
+}
+
+
+/* ---------------------------------------------------------
+ * Critical notifications
+ * --------------------------------------------------------- */
+
+.notification.critical {
+    border: 2px solid @accent2;
+    border-radius: var(--border-radius);
+}
+
+
+/* ---------------------------------------------------------
+ * Notification content
+ * --------------------------------------------------------- */
+
+.notification-content {
+    color: @text;
+
+    margin: 10px;
+
+    font-weight: 700;
+}
+
+.notification-content .text-box {
+    margin: 0 0 0 15px;
+}
+
+.notification-content .time {
+    padding: 2px;
+
+    font-size: 0.95rem;
+    font-weight: 800;
+
+    color: @subtext;
+}
+
+.notification-content .summary {
+    font-size: 1rem;
+    font-weight: 800;
+
+    padding: 2px 0;
+    margin-bottom: 2px;
+
+    color: @text;
+}
+
+.notification-content .body {
+    color: @subtext;
+
+    font-size: 0.8rem;
+}
+
+
+/* =========================================================
+ * INLINE REPLIES / ACTIONS
+ * ========================================================= */
+
+.notification-row .inline-reply-entry,
+.notification-row .inline-reply-button {
+    margin: 5px -5px -5px -5px;
+    padding: 10px 15px;
+
+    border-radius: var(--border-radius);
+
+    background: @base;
+    color: @text;
+}
+
+.notification-row .inline-reply-entry {
+    margin-right: 10px;
+}
+
+.notification-row .inline-reply-button:hover {
+    background: @accent_dim;
+    color: @crust;
+}
+
+.notification-alt-actions {
+    padding: 5px 0;
+}
+
+.notification-action {
+    font-weight: 700;
+
+    border-radius: var(--border-radius);
+
+    background: @base;
+    color: @text;
+
+    margin: 0 5px;
+    padding: 10px 0;
+}
+
+.notification-action:hover,
+.notification-action:active {
+    background: @accent;
+    color: @crust;
+}
+
+
+/* =========================================================
+ * CONTROL CENTER
+ * ========================================================= */
+
+.control-center {
+    background: @bar_bg;
+
+    border-radius: var(--border-radius);
+
+    margin: 5px;
+    padding: 5px 5px 0 5px;
+
+    border: 1px solid @sep;
+}
+
+
+/* ---------------------------------------------------------
+ * Notifications inside control center
+ * --------------------------------------------------------- */
+
+.control-center .notification-background {
+    background: @base_alt;
+
+    box-shadow: var(--shadow);
+
+    border: 1px solid @sep;
+}
+
+
+/* Hide close buttons inside notification center */
+
+.control-center .notification-background .close-button,
+.notification-group-close-button {
+    opacity: 0;
+}
+
+
+/* =========================================================
+ * NOTIFICATION GROUPS
+ * ========================================================= */
+
+.notification-group {
+    transition: 200ms;
+}
+
+.notification-group:not(.collapsed) {
+    margin: 8px;
+}
+
+.notification-group-headers,
+.notification-group-buttons {
+    color: @text;
+    font-weight: bold;
+
+    background: @base;
+
+    border-radius: var(--border-radius);
+
+    padding: 4px 8px;
+}
+
+.notification-group-headers > label {
+    margin: 0 3px;
+
+    font-size: 1rem;
+}
+
+.notification-group-icon {
+    color: @accent;
+}
+
+.notification-group-buttons .image-button {
+    background: transparent;
+
+    color: @text;
+
+    padding: 4px;
+
+    border-radius: var(--border-radius);
+}
+
+.notification-group-buttons .image-button:hover {
+    background: @accent_dim;
+    color: @crust;
+}
+
+
+/* =========================================================
+ * WIDGETS
+ * ========================================================= */
+
+.widget {
+    margin: 5px;
+
+    color: @text;
+}
+
+
+/* =========================================================
+ * MPRIS
+ * ========================================================= */
+
+.widget-mpris-album-art {
+    border-radius: var(--border-radius);
+
+    margin: 6px 4px;
+}
+
+.widget-mpris-title {
+    font-weight: 700;
+
+    font-size: 1.2rem;
+
+    margin: 0 3px;
+
+    color: @accent;
+}
+
+.widget-mpris-subtitle {
+    color: @subtext;
+
+    font-weight: 700;
+
+    font-size: 0.9rem;
+
+    margin: 0 3px;
+}
+
+.mpris-background {
+    border-radius: 14px;
+
+    margin: 3px;
+}
+
+.widget-mpris {
+    border-radius: var(--border-radius);
+
+    box-shadow: var(--shadow);
+}
+
+.mpris-overlay {
+    border-radius: var(--border-radius);
+
+    padding: 10px;
+
+    background: alpha(@crust, 0.65);
+}
+
+
+/* ---------------------------------------------------------
+ * MPRIS control buttons
+ * --------------------------------------------------------- */
+
+.mpris-overlay > box:last-child {
+    border-radius: var(--border-radius-xl);
+
+    padding: 0 5px;
+
+    background: alpha(@base, 0.75);
+}
+
+.widget-mpris-player button {
+    padding: 5px;
+
+    margin: 0 2.5px;
+}
+
+.widget-mpris-player button:hover {
+    border-radius: var(--border-radius-s);
+
+    background: @accent;
+    color: @crust;
+}
+
+
+/* =========================================================
+ * DO NOT DISTURB
+ * ========================================================= */
+
+.widget-dnd {
+    padding: 10px 15px;
+
+    border-radius: var(--border-radius);
+
+    background: @base;
+
+    box-shadow: var(--shadow);
+
+    color: @text;
+}
+
+.widget-dnd > label {
+    font-size: 1rem;
+
+    font-weight: 700;
+}
+
+
+/* ---------------------------------------------------------
+ * DND switch
+ * --------------------------------------------------------- */
+
+.widget-dnd switch {
+    background: @base_alt;
+
+    border-radius: var(--border-radius-s);
+
+    box-shadow: none;
+
+    padding: 2px;
+
+    transition: 200ms;
+}
+
+.widget-dnd switch slider {
+    background: @text;
+
+    border-radius: var(--border-radius-s);
+}
+
+.widget-dnd switch:hover {
+    background: @accent_dim;
+}
+
+.widget-dnd switch:checked {
+    background: @accent;
+}
+
+.widget-dnd switch:checked slider {
+    background: @crust;
+}
+
+
+/* =========================================================
+ * NOTIFICATION LIST
+ * ========================================================= */
+
+.widget-notifications {
+    margin: 0;
+}
+
+
+/* =========================================================
+ * BUTTON GRID
+ * ========================================================= */
+
+.widget-buttons-grid {
+    border-radius: var(--border-radius);
+
+    padding: 5px 15px;
+
+    margin-bottom: 5px;
+
+    background: @base;
+
+    box-shadow: var(--shadow);
+}
+
+.widget-buttons-grid button {
+    padding: 10px;
+
+    margin: 3px;
+
+    min-width: 2rem;
+
+    background: @base_alt;
+
+    border-radius: var(--border-radius);
+
+    transition: 200ms;
+}
+
+.widget-buttons-grid button > label {
+    font-family: "CaskaydiaCove Nerd Font Propo";
+
+    font-size: 16px;
+
+    color: @text;
+}
+
+.widget-buttons-grid button:hover {
+    background: @accent;
+
+    color: @crust;
+}
+
+.widget-buttons-grid button:hover > label {
+    color: @crust;
+}
+
+.widget-buttons-grid button:checked {
+    background: @accent2;
+}
+
+.widget-buttons-grid button:checked > label {
+    color: @crust;
+}
+
+
+/* =========================================================
+ * VOLUME / BACKLIGHT
+ * ========================================================= */
+
+.widget-volume,
+.widget-backlight {
+    padding: 8px 14px;
+
+    margin: 5px 0;
+
+    border-radius: 12px;
+
+    color: @text;
+
+    font-weight: 800;
+
+    background: @base;
+}
+
+.widget-volume label,
+.widget-backlight label {
+    font-size: 1.1rem;
+}
+
+
+/* ---------------------------------------------------------
+ * Sliders
+ * --------------------------------------------------------- */
+
+.widget-volume slider,
+.widget-backlight slider {
+    border-radius: 24px;
+
+    margin: -8px;
+
+    background: @text;
+
+    box-shadow:
+        inset 0 1px 2px rgba(255, 255, 255, 0.15),
+        0 4px 4px rgba(0, 0, 0, 0.4);
+
+    opacity: 1;
+}
+
+.widget-volume trough,
+.widget-backlight trough {
+    background: @base_alt;
+
+    margin-left: 8px;
+
+    border-radius: 12px;
+}
+
+.widget-volume highlight,
+.widget-backlight highlight {
+    padding: 3.5px;
+
+    border-radius: 12px;
+
+    background: @accent;
+}
+
+
+/* =========================================================
+ * EMPTY NOTIFICATION CENTER
+ * ========================================================= */
+
+.control-center-list-placeholder {
+    color: @subtext;
+}
+
+
+/* =========================================================
+ * TRANSPARENT BACKGROUND
+ * ========================================================= */
+
+.blank-window {
+    background: transparent;
+}
+

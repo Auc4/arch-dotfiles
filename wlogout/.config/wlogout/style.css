@@ -1,0 +1,51 @@
+* {
+    all: unset;
+    background-image: none;
+    margin: unset;
+    padding: unset;
+    transition: 200ms cubic-bezier(0, 0, 1, 1);
+    font-size: 16px;
+    font-weight: bold;
+}
+
+window {
+	background-color: rgba(255,154,110,0.3);
+}
+
+button {
+	color: #fffff0;
+	background-color: #775f78;
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: 25%;
+}
+
+button:hover, button:focus {
+	background-color: #5b485b; 
+	outline-style: none;
+}
+
+#lock {
+	background-image: image(url("/home/auca/.config/wlogout/images/lock.svg"));
+}
+
+#hibernate {
+	background-image: image(url("/home/auca/.config/wlogout/images/hibernate.svg"));
+}
+
+#logout {
+	background-image: image(url("/home/auca/.config/wlogout/images/logout.svg"));
+}
+
+#shutdown {
+	background-image: image(url("/home/auca/.config/wlogout/images/shutdown.svg"));
+}
+#suspend {
+	background-image: image(url("/home/auca/.config/wlogout/images/suspend.svg"));
+}
+
+#reboot {
+	background-image: image(url("/home/auca/.config/wlogout/images/reboot.svg"));
+}
+
+
